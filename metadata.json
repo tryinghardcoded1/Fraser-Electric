@@ -1,0 +1,8 @@
+{
+  "name": "Fraser Electric Inc.",
+  "description": "Licensed residential and commercial electrical contractor in Ridgewood, NY delivering installations, panel upgrades, lighting systems, generators, and 24/7 emergency service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#0B0D10"/>
+  <rect x="24" y="24" width="464" height="464" rx="76" stroke="#F15A24" stroke-opacity="0.28" stroke-width="6"/>
+  <!-- Architectural Roofline -->
+  <path d="M96 244L256 108L416 244" stroke="#F3F5F7" stroke-width="34" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- Chimney -->
+  <path d="M168 158V116H198V134" stroke="#F15A24" stroke-width="20" stroke-linecap="square"/>
+  <!-- House Walls -->
+  <path d="M150 228V386H362V228" stroke="#F3F5F7" stroke-width="30" stroke-linecap="square" stroke-linejoin="miter"/>
+  <!-- Precision Electrical Plug Mark -->
+  <rect x="220" y="266" width="72" height="58" rx="14" fill="#F15A24"/>
+  <rect x="234" y="232" width="14" height="38" rx="4" fill="#F15A24"/>
+  <rect x="264" y="232" width="14" height="38" rx="4" fill="#F15A24"/>
+  <rect x="248" y="324" width="16" height="62" fill="#F15A24"/>
+</svg>
